@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wren and the Twin Lanterns — a spot-the-difference hunt</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #171226; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         font-family: Georgia, 'Times New Roman', serif; }
+  #stage { position: relative; }
+  canvas { display: block; border-radius: 10px; box-shadow: 0 18px 60px rgba(0,0,0,.65);
+           cursor: crosshair; background: #241a3d; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Wren and the Twin Lanterns spot the difference game"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
